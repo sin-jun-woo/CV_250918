@@ -1,0 +1,52 @@
+<!-- HTML5 문서 유형임을 선언합니다. -->
+<!DOCTYPE html>
+<!-- <html>은 HTML 문서의 최상위 요소입니다. lang="ko"는 이 문서의 주 언어가 한국어임을 명시합니다. -->
+<html lang="ko">
+  <head>
+    <!-- 문자 인코딩을 UTF-8로 설정하여 한글 등 다국어 문자가 깨지지 않도록 합니다. -->
+    <meta charset="UTF-8" />
+    <!-- 뷰포트 설정을 통해 모바일 기기 등 다양한 화면 크기에서 페이지가 적절하게 보이도록 합니다. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 브라우저 탭에 표시될 문서의 제목을 설정합니다. -->
+    <title>Document</title>
+    <!-- 외부 CSS 파일(style3.css)을 연결하여 페이지의 스타일을 적용합니다. -->
+    <link rel="stylesheet" href="./style3.css" />
+  </head>
+  <body>
+    <!-- <h1>은 페이지의 가장 중요한 제목을 나타냅니다. -->
+    <h1>오늘의 일기</h1>
+
+    <!-- <form> 태그로 사용자 입력 요소들을 감싸서 하나의 양식으로 그룹화합니다. -->
+    <form id="diary-form">
+      <div>
+        <!-- <label>은 입력 요소에 대한 설명을 제공합니다. for="mood"는 id가 "mood"인 요소와 연결됩니다. -->
+        <label for="mood">오늘의 기분 : </label>
+        <!-- <select>는 여러 옵션 중 하나를 선택할 수 있는 드롭다운 메뉴를 만듭니다. -->
+        <select id="mood">
+          <!-- <option>은 드롭다운 메뉴의 각 항목입니다. value는 스크립트에서 사용될 값입니다. -->
+          <!-- selected 속성은 페이지 로드 시 이 옵션이 기본으로 선택되도록 합니다. -->
+          <option value="none" selected>모름</option>
+          <option value="good">좋음</option>
+          <option value="average">보통</option>
+          <option value="bad">나쁨</option>
+        </select>
+      </div>
+      <!-- <p> 태그는 JavaScript를 통해 기분에 맞는 질문이 표시될 공간입니다. -->
+      <p id="mood-question"></p>
+      <!-- <input>은 텍스트를 입력받는 필드입니다. placeholder는 사용자가 입력하기 전에 보여줄 안내 문구입니다. -->
+      <input
+        type="text"
+        id="input-text"
+        placeholder="일기 내용을 입력하세요."
+      />
+      <!-- <button>은 클릭 가능한 버튼입니다. type="button"은 폼을 자동으로 제출하지 않도록 합니다. -->
+      <button type="button" id="submit-button">입력</button>
+    </form>
+
+    <!-- <div>는 JavaScript를 통해 작성된 일기 내용이 추가될 컨테이너입니다. -->
+    <div id="diary-content"></div>
+
+    <!-- 외부 JavaScript 파일(app3.js)을 연결합니다. <body> 끝에 위치시켜 HTML이 모두 로드된 후 실행되도록 합니다. -->
+    <script src="./app3.js"></script>
+  </body>
+</html>

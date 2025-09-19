@@ -1,0 +1,85 @@
+/* body 태그에 적용될 스타일을 정의합니다. 페이지 전체의 기본 폰트, 여백, 배경색 등을 설정합니다. */
+body {
+  /* 기본 글꼴을 Arial로 설정하고, Arial이 없을 경우 기본 sans-serif 글꼴을 사용합니다. */
+  font-family: "Arial", sans-serif;
+  /* 브라우저가 기본적으로 적용하는 body의 바깥쪽 여백(margin)을 제거합니다. */
+  margin: 0;
+  /* body 요소의 안쪽 여백을 모든 방향으로 20px씩 추가합니다. */
+  padding: 20px;
+  /* body 내 텍스트의 기본 크기를 18px로 설정합니다. */
+  font-size: 18px;
+  /* 페이지의 배경색을 연한 회색(#f4f4f4)으로 설정합니다. */
+  background-color: #f4f4f4;
+}
+
+/* div 태그에 적용될 스타일을 정의합니다. 여기서는 드롭다운 메뉴를 감싸는 컨테이너의 스타일을 지정합니다. */
+div {
+  /* 너비를 부모 요소(body)의 90%로 설정합니다. */
+  width: 90%;
+  /* 최대 너비를 360px로 제한하여 화면이 커져도 너무 넓어지지 않게 합니다. */
+  max-width: 360px;
+  /* 배경색을 흰색으로 설정합니다. */
+  background-color: white;
+  /* 안쪽 여백을 모든 방향으로 15px씩 추가합니다. */
+  padding: 15px;
+  /* 요소에 그림자 효과를 주어 입체감을 더합니다. */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  /* 모서리를 8px만큼 둥글게 만듭니다. */
+  border-radius: 8px;
+  /* 좌우 여백을 'auto'로 설정하여 블록 요소를 수평 중앙에 배치합니다. */
+  margin: auto;
+}
+
+/* label 태그에 적용될 스타일을 정의합니다. */
+label {
+  /* label을 블록 레벨 요소로 만들어 한 줄을 모두 차지하게 합니다. */
+  display: block;
+  /* 글자 크기를 16px로 설정합니다. */
+  font-size: 16px;
+  /* 라벨 아래쪽에 8px의 바깥쪽 여백을 추가하여 select 요소와의 간격을 만듭니다. */
+  margin-bottom: 8px;
+  /* 글자색을 어두운 회색(#333)으로 설정합니다. */
+  color: #333;
+}
+
+/* select 태그(드롭다운 메뉴)에 적용될 스타일입니다. */
+select {
+  /* 너비를 부모 요소(div)의 100%로 설정하여 꽉 채웁니다. */
+  width: 100%;
+  /* 안쪽 여백을 10px로 설정합니다. */
+  padding: 10px;
+  /* 글자 크기를 16px로 설정합니다. */
+  font-size: 16px;
+  /* 1px 두께의 연한 회색(#ccc) 실선 테두리를 추가합니다. */
+  border: 1px solid #ccc;
+  /* 모서리를 4px만큼 둥글게 만듭니다. */
+  border-radius: 4px;
+  /* 브라우저의 기본 드롭다운 화살표 등 기본 UI를 제거합니다. (웹킷, 모질라 등 브라우저 호환성을 위해 -webkit-appearance도 함께 쓰는 것이 좋습니다) */
+  appearance: none;
+  /* 배경색을 흰색으로 설정합니다. */
+  background-color: #fff;
+  /* 마우스 커서를 올렸을 때 손가락 모양으로 변경하여 클릭 가능함을 알립니다. */
+  cursor: pointer;
+}
+
+/* Internet Explorer 10, 11에서 기본 드롭다운 화살표를 제거하기 위한 코드입니다. */
+select::-ms-expand {
+  display: none;
+}
+/* Firefox에서 포커스 시 생기는 점선 테두리를 제거하고 텍스트 색상을 유지하기 위한 트릭입니다. */
+select:-moz-focusring {
+  color: transparent;
+  text-shadow: 0 0 0 #000;
+}
+
+/* select 태그에 커스텀 드롭다운 화살표를 추가합니다. */
+select {
+  /* SVG 이미지를 배경 이미지로 사용하여 아래쪽 화살표 아이콘을 만듭니다. */
+  background-image: url('data:image/svg+xml;charset=US-ASCII,<svg width="12" height="12" xmlns="http://www.w3.org/2000/svg"><path d="M6 9L2 5h8z" fill="%23333"/></svg>');
+  /* 배경 이미지가 반복되지 않도록 설정합니다. */
+  background-repeat: no-repeat;
+  /* 배경 이미지(화살표)의 위치를 오른쪽에서 10px 떨어진 수직 중앙으로 설정합니다. */
+  background-position: right 10px center;
+  /* 배경 이미지의 크기를 12px로 설정합니다. */
+  background-size: 12px;
+}

@@ -1,0 +1,41 @@
+<!-- HTML5 문서 유형임을 선언합니다. 브라우저가 이 문서를 표준에 맞게 해석하도록 합니다. -->
+<!DOCTYPE html>
+<!-- <html>은 HTML 문서의 최상위 요소입니다. lang="ko"는 이 문서의 주 언어가 한국어임을 명시합니다. -->
+<html lang="ko">
+  <!-- <head> 태그는 문서의 메타데이터(metadata)를 담는 부분으로, 페이지에 직접 표시되지 않습니다. -->
+  <head>
+    <!-- 문자 인코딩을 UTF-8로 설정하여 한글 등 다국어 문자가 깨지지 않도록 합니다. -->
+    <meta charset="UTF-8" />
+    <!-- 뷰포트 설정을 통해 모바일 기기 등 다양한 화면 크기에서 페이지가 적절하게 보이도록 합니다. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 브라우저 탭에 표시될 문서의 제목을 설정합니다. -->
+    <title>Document</title>
+    <!-- 외부 CSS 파일(style2.css)을 연결하여 페이지의 스타일을 적용합니다. -->
+    <link rel="stylesheet" href="./style2.css" />
+  </head>
+  <!-- <body> 태그는 웹페이지에 실제로 표시되는 모든 콘텐츠를 담는 부분입니다. -->
+  <body>
+    <!-- <div>는 라벨과 드롭다운 메뉴를 하나의 그룹으로 묶는 역할을 합니다. -->
+    <div>
+      <!-- <label>은 입력 요소에 대한 설명을 제공합니다. for="clothing"은 id가 "clothing"인 요소와 연결됩니다. -->
+      <label for="clothing">옷 스타일 선택 : </label>
+      <!-- <select>는 여러 옵션 중 하나를 선택할 수 있는 드롭다운 메뉴를 만듭니다. id="clothing"은 이 메뉴의 고유 식별자입니다. -->
+      <select id="clothing">
+        <!-- <optgroup>은 드롭다운 메뉴 내에서 관련 있는 옵션들을 그룹화합니다. label="외투"는 그룹의 제목을 표시합니다. -->
+        <optgroup label="외투">
+          <!-- <option>은 드롭다운 메뉴의 각 항목을 나타냅니다. value는 서버로 전송될 값입니다. -->
+          <option value="jacket">자켓</option>
+          <option value="coat">코트</option>
+          <option value="hoodie">후드</option>
+        </optgroup>
+        <!-- 또 다른 옵션 그룹입니다. -->
+        <optgroup label="상의">
+          <!-- selected 속성은 페이지가 로드될 때 이 옵션이 기본적으로 선택되도록 합니다. -->
+          <option value="t-shirt" selected>티셔츠</option>
+          <option value="blouse">블라우스</option>
+          <option value="sweater">스웨터</option>
+        </optgroup>
+      </select>
+    </div>
+  </body>
+</html>

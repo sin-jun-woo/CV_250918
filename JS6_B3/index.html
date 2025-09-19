@@ -1,0 +1,55 @@
+<!-- HTML5 문서 유형임을 선언합니다. 웹 브라우저가 이 문서를 표준에 맞게 해석하도록 합니다. -->
+<!DOCTYPE html>
+<!-- <html>은 HTML 문서의 최상위(root) 요소입니다. lang="ko" 속성은 이 문서의 주 사용 언어가 한국어임을 명시합니다. -->
+<html lang="ko">
+  <!-- <head> 태그는 문서의 메타데이터(metadata)를 담는 부분으로, 페이지에 직접 표시되지 않습니다. -->
+  <head>
+    <!-- 문자 인코딩을 UTF-8로 설정하여 한글을 포함한 다국어 문자가 깨지지 않도록 합니다. -->
+    <meta charset="UTF-8" />
+    <!-- 뷰포트(viewport) 설정을 통해 모바일 기기 등 다양한 화면 크기에서 페이지가 적절하게 보이도록 합니다. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 브라우저 탭에 표시될 문서의 제목을 설정합니다. -->
+    <title>Document</title>
+    <!-- 외부 CSS 파일(style.css)을 연결하여 페이지의 스타일을 적용합니다. -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <!-- <body> 태그는 웹페이지에 실제로 표시되는 모든 콘텐츠를 담는 부분입니다. -->
+  <body>
+    <!-- <h1>은 가장 중요한 제목을 나타내는 태그입니다. 여기서는 '로그인'이라는 페이지 제목으로 사용됩니다. -->
+    <h1>로그인</h1>
+
+    <!-- <form>은 사용자로부터 입력을 받기 위한 양식을 만듭니다. id="email-form"은 JavaScript에서 이 폼을 쉽게 선택하기 위한 고유 식별자입니다. -->
+    <form id="email-form">
+      <!-- <div>는 이메일 라벨과 입력 필드를 하나의 그룹으로 묶는 역할을 합니다. -->
+      <div>
+        <!-- <label>은 입력 필드에 대한 설명(이름표)을 제공합니다. for="user-email"은 id가 "user-email"인 <input> 요소와 연결됩니다. -->
+        <label for="user-email">이메일:</label>
+        <!-- <input>은 사용자로부터 데이터를 입력받는 필드입니다. -->
+        <!-- type="email"은 이메일 형식의 입력을 받도록 지정합니다. -->
+        <!-- id="user-email"은 이 필드의 고유 식별자이며, <label>의 for 속성과 연결됩니다. -->
+        <!-- required 속성은 이 필드가 필수 입력 항목임을 나타냅니다. -->
+        <input type="email" id="user-email" required />
+      </div>
+      <!-- <div>는 비밀번호 라벨과 입력 필드를 하나의 그룹으로 묶습니다. -->
+      <div>
+        <!-- 비밀번호 입력 필드에 대한 라벨입니다. -->
+        <label for="user-password">비밀번호:</label>
+        <!-- type="password"는 입력된 내용이 ●●●● 형태로 가려져 보이도록 합니다. -->
+        <input type="password" id="user-password" required />
+      </div>
+      <!-- '아이디 기억하기' 체크박스와 라벨을 그룹으로 묶습니다. class="checkbox-group"은 CSS 스타일링을 위해 사용됩니다. -->
+      <div class="checkbox-group">
+        <!-- type="checkbox"는 사용자가 선택/해제할 수 있는 체크박스를 만듭니다. -->
+        <input type="checkbox" id="remember-me" />
+        <!-- 체크박스에 대한 설명 라벨입니다. -->
+        <label for="remember-me">아이디 기억하기</label>
+      </div>
+      <!-- <button>은 클릭 가능한 버튼을 만듭니다. type="submit"은 이 버튼이 폼을 제출하는 역할을 함을 명시합니다. -->
+      <button type="submit">제출</button>
+    </form>
+
+    <!-- 외부 JavaScript 파일(app.js)을 연결합니다. -->
+    <!-- <body> 태그가 닫히기 직전에 스크립트를 위치시키면, HTML 요소들이 모두 로드된 후에 스크립트가 실행되어 안정적입니다. -->
+    <script src="./app.js"></script>
+  </body>
+</html>
